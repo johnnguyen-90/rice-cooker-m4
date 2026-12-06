@@ -1,14 +1,16 @@
 // What Your Rice Cooker Has Been Waiting to Say — make.fun mini entry.
 // The program writes exactly one line, in the rice cooker's own voice,
 // to the output entry file. Nothing else is printed to the entry file.
+// v2: the keep-warm button as one-sided care — the cooker keeps dinner
+// warm every night, but nobody has ever kept the cooker warm.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The line itself: six years of watching the same person burn the rice,
-// blame the machine, and eat it anyway — and one perfect pot, unexplained.
+// The line itself: six years of one-sided care — pressed to keep-warm
+// every night and left alone, while nobody ever kept the cooker warm.
 const ENTRY =
-  "Six years I have watched you burn the rice, blame the cooker, and eat it anyway. Tonight I cooked it perfectly. You will never know why.";
+  "Every night you press keep-warm and walk away. Six years I have kept your dinner warm. Nobody has ever kept me warm.";
 
 function outputDir(): string {
   return process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
